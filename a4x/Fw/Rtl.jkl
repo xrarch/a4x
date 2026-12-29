@@ -28,5 +28,5 @@ FN RtljUnlockStream (
     IN lockcontext : UWORD,
 )
 
-    NOTHING
+    // NOTHING
 END
